@@ -1,7 +1,7 @@
 import random
 import os
 
-password = "admin123"
+password = "admin1256"
 
 def processData(userData):
     try:
